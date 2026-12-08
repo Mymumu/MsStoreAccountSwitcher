@@ -1,0 +1,22 @@
+# Build artifacts (publish EXE via GitHub Releases instead of committing binaries)
+*.exe
+*.pdb
+*.dll
+bin/
+obj/
+dist/
+
+# IDE & OS metadata
+.vs/
+.vscode/
+*.user
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Never commit any accidental local snapshots or tokens
+Profiles/
+Backups/
+settings.dat
+*.tbres
+config.json
